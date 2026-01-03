@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    scroll-behavior: smooth;
+}
+#home{
+    background-color: rgb(233, 138, 244);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+.nom{
+    font-size:60px ;
+    color:rgb(241, 245, 249);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+.ph{
+    color: rgb(241, 239, 238);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
+}
+
+nav {
+    position: fixed;   
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(244, 136, 231, 0.7); 
+    padding: 10px 0;
+    z-index: 1000;     
+}
+
+nav ul {
+    display: flex;
+    justify-content: center; 
+    list-style: none;
+    gap: 30px; 
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffb6c1;  
+}
+
+
+#about-skills {
+    min-height: 100vh;
+    background-color: #ffffff;
+    padding: 80px 20px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.about h2 {
+    color: #c96fd8;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+}
+
+
+.skills {
+    margin-top: 80px;
+}
+
+.skills h2 {
+    color: #c96fd8;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background-color: #f6d9ff;
+    width: 250px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+}
+
+.skill-card h3 {
+    color: #8a2be2;
+    margin-bottom: 15px;
+}
+
+.skill-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skill-card ul li {
+    margin: 8px 0;
+    color: #333;
+    font-size: 15px;
+}
+#portfolio {
+    min-height: 100vh;
+    padding: 80px 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+#portfolio h2 {
+    color: #c96fd8;
+    font-size: 36px;
+}
+
+.portfolio-intro {
+    max-width: 600px;
+    margin: 20px auto 40px;
+    color: #555;
+}
+
+
+
+
+.portfolio-filters button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    margin: 5px;
+    background-color: #eee;
+    cursor: pointer;
+}
+
+.portfolio-filters .active {
+    background-color: #c96fd8;
+    color: white;
+}
+
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+.project-card {
+    background: #f6d9ff;
+    border-radius: 25px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.data { background: #6a5acd; }
+.web { background: #ff69b4; }
+.design { background: #20b2aa; }
+
+.tech {
+    font-size: 12px;
+    margin: 10px 0;
+    color: #333;
+}
+
+.btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 15px;
+    background: #8a2be2;
+    color: white;
+    cursor: pointer;
+}
+#contact {
+    min-height: 100vh;
+    padding: 80px 20px;
+    background: #ffd6f5;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+#contact h2 {
+    font-size: 36px;
+    color: #c96fd8;
+}
+
+.contact-intro {
+    margin: 15px auto 40px;
+    max-width: 500px;
+    color: #555;
+}
+
+.contact-container {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+
+.contact-info {
+    background: #f7b4ff;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: left;
+    font-size: 16px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.contact-form button {
+    padding: 12px;
+    background: #c96fd8;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #a955c9;
+}
+
+
+
+
